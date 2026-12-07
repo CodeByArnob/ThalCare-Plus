@@ -1,0 +1,233 @@
+[
+  {
+    "fullName": "Prof. Dr. M. A. Khan",
+    "specialty": "Hematologist & BMT Specialist",
+    "city": "Dhaka",
+    "hospital": "Dhaka Medical College Hospital",
+    "keywords": ["prof. dr. m. a. khan", "hematology", "bmt", "bone marrow transplant", "dhaka", "dmch", "hematologist", "blood disease", "রক্তরোগ", "এম এ খান"]
+  },
+  {
+    "fullName": "Prof. Dr. Belayet Hossain",
+    "specialty": "Pediatric Hematology",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Shishu Hospital & Institute",
+    "keywords": ["prof. dr. belayet hossain", "pediatric hematology", "shishu hospital", "dhaka", "children", "blood disease", "শিশু", "থ্যালাসেমিয়া", "বেলায়েত হোসেন"]
+  },
+  {
+    "fullName": "Prof. Dr. Salma Chowdhury",
+    "specialty": "Hematology Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["prof. dr. salma chowdhury", "hematology", "bsmmu", "dhaka", "thalassemia", "blood disease", "সালমা চৌধুরী"]
+  },
+  {
+    "fullName": "Prof. Dr. Masuda Begum",
+    "specialty": "Hematology Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["prof. dr. masuda begum", "hematology", "bsmmu", "dhaka", "blood disease", "মাসুদা বেগম"]
+  },
+  {
+    "fullName": "Dr. Akhterul Islam",
+    "specialty": "Pediatric Hematologist & Oncologist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["dr. akhterul islam", "pediatric hematology", "bsmmu", "dhaka", "children", "blood disease", "আখতারুল ইসলাম"]
+  },
+  {
+    "fullName": "Dr. Tanjina Chowdhury",
+    "specialty": "Pediatric Hematologist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["dr. tanjina chowdhury", "pediatric hematology", "bsmmu", "dhaka", "children", "blood disease", "তানজিনা চৌধুরী"]
+  },
+  {
+    "fullName": "Prof. Dr. Jalaluddin Ashraful Haq",
+    "specialty": "Blood Disease Specialist",
+    "city": "Dhaka",
+    "hospital": "Ibrahim Medical College & BIRDEM General Hospital",
+    "keywords": ["prof. dr. jalaluddin ashraful haq", "blood disease", "birdem", "dhaka", "hematology", "জালালউদ্দিন আশরাফুল হক"]
+  },
+  {
+    "fullName": "Dr. Kamruzzaman",
+    "specialty": "Pediatric Hematology & Thalassemia Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Shishu Hospital & Institute",
+    "keywords": ["dr. kamruzzaman", "pediatric hematology", "shishu", "dhaka", "thalassemia", "কামরুজ্জামান"]
+  },
+  {
+    "fullName": "Prof. Dr. Brig. Gen. (Retd.) AKM Mustafa Sarwar",
+    "specialty": "Hematologist & BMT Specialist",
+    "city": "Dhaka",
+    "hospital": "Combined Military Hospital (CMH)",
+    "keywords": ["prof. dr. brig. gen. akm mustafa sarwar", "cmh", "evercare", "dhaka", "bmt", "hematology", "মোস্তফা সারওয়ার"]
+  },
+  {
+    "fullName": "Dr. Abu Jafar Mohammed Saleh",
+    "specialty": "Hemato-Oncologist",
+    "city": "Dhaka",
+    "hospital": "Evercare Hospital Dhaka",
+    "keywords": ["dr. abu jafar mohammed saleh", "hemato oncology", "evercare", "dhaka", "cancer", "hematologist", "আবু জাফর মোহাম্মদ সালেহ"]
+  },
+  {
+    "fullName": "Prof. Dr. Abdul Aziz",
+    "specialty": "Hematology Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["prof. dr. abdul aziz", "hematology", "bsmmu", "dhaka", "blood disease", "আব্দুল আজিজ"]
+  },
+  {
+    "fullName": "Prof. Dr. Selina Khanum",
+    "specialty": "Pediatric Hematology & Thalassemia Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Shishu Hospital & Institute",
+    "keywords": ["prof. dr. selina khanum", "pediatric hematology", "shishu", "dhaka", "thalassemia", "সেলিনা খানম"]
+  },
+  {
+    "fullName": "Dr. Mafruha Rahman",
+    "specialty": "Hemato-Oncologist & Blood Disease Specialist",
+    "city": "Dhaka",
+    "hospital": "National Institute of Cancer Research & Hospital",
+    "keywords": ["dr. mafruha rahman", "hemato oncology", "nicrh", "dhaka", "cancer", "blood disease", "মাফরুহা রহমান"]
+  },
+  {
+    "fullName": "Prof. Dr. Md. Mahbubur Rahman",
+    "specialty": "Hematologist & Blood Specialist",
+    "city": "Dhaka",
+    "hospital": "National Institute of Blood Diseases & Bone Marrow Transplant",
+    "keywords": ["prof. dr. md. mahbubur rahman", "nibd", "dhaka", "hematology", "bmt", "রক্তরোগ", "মাহবুবুর রহমান"]
+  },
+  {
+    "fullName": "Dr. Munshi Habibullah",
+    "specialty": "Thalassemia Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Thalassemia Foundation",
+    "keywords": ["dr. munshi habibullah", "thalassemia", "btf", "dhaka", "blood transfusion", "থ্যালাসেমিয়া", "মুনশী হাবিবুল্লাহ"]
+  },
+  {
+    "fullName": "Dr. Amin Lutful Kabir",
+    "specialty": "Hematology & Hemato-Oncology Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "keywords": ["dr. amin lutful kabir", "hematology", "bsmmu", "dhaka", "hemato oncology", "আমীন লুৎফুল কবির"]
+  },
+  {
+    "fullName": "Dr. Shahrukh Ahmed",
+    "specialty": "Hematology Specialist",
+    "city": "Dhaka",
+    "hospital": "Ibn Sina Specialized Hospital",
+    "keywords": ["dr. shahrukh ahmed", "hematology", "ibn sina", "dhaka", "dhanmondi", "শাহরুখ আহমেদ"]
+  },
+  {
+    "fullName": "Dr. Tasneem Ara",
+    "specialty": "Hematology & Blood Disease Specialist",
+    "city": "Dhaka",
+    "hospital": "Dhaka Medical College Hospital",
+    "keywords": ["dr. tasneem ara", "hematology", "dmch", "dhaka", "blood disease", "তাসনীম আরা"]
+  },
+  {
+    "fullName": "Dr. Farzana Rahman",
+    "specialty": "Pediatric Hematology Specialist",
+    "city": "Chattogram",
+    "hospital": "Chattogram Medical College Hospital",
+    "keywords": ["dr. farzana rahman", "pediatric hematology", "cmch", "chittagong", "chattogram", "শিশু", "ফারজানা রহমান"]
+  },
+  {
+    "fullName": "Prof. Dr. Mohammad Golam Rabbani",
+    "specialty": "Hematology & Thalassemia Specialist",
+    "city": "Rajshahi",
+    "hospital": "Rajshahi Medical College Hospital",
+    "keywords": ["prof. dr. mohammad golam rabbani", "hematology", "rmch", "rajshahi", "thalassemia", "গোলাম রব্বানী"]
+  },
+  {
+    "fullName": "Dr. Sheikh Saiful Islam",
+    "specialty": "Hematology Specialist",
+    "city": "Khulna",
+    "hospital": "Khulna Medical College Hospital",
+    "keywords": ["dr. sheikh saiful islam", "hematology", "kmch", "khulna", "blood disease", "সাইফুল ইসলাম"]
+  },
+  {
+    "fullName": "Dr. A. K. M. Kamruzzaman",
+    "specialty": "Blood Disease Specialist",
+    "city": "Sylhet",
+    "hospital": "Sylhet MAG Osmani Medical College Hospital",
+    "keywords": ["dr. a. k. m. kamruzzaman", "blood disease", "osmani", "sylhet", "hematology", "কামরুজ্জামান"]
+  },
+  {
+    "fullName": "Dr. Mohammad Ali",
+    "specialty": "Hemato-Oncologist",
+    "city": "Mymensingh",
+    "hospital": "Mymensingh Medical College Hospital",
+    "keywords": ["dr. mohammad ali", "hemato oncology", "mmch", "mymensingh", "hematology", "মোহাম্মদ আলী"]
+  },
+  {
+    "fullName": "Dr. Afroza Begum",
+    "specialty": "Pediatric Hematology Specialist",
+    "city": "Rangpur",
+    "hospital": "Rangpur Medical College Hospital",
+    "keywords": ["dr. afroza begum", "pediatric hematology", "rpmch", "rangpur", "children", "আফরোজা বেগম"]
+  },
+  {
+    "fullName": "Dr. Md. Rafiqul Islam",
+    "specialty": "Hematology & Thalassemia Specialist",
+    "city": "Barishal",
+    "hospital": "Barishal Sher-e-Bangla Medical College Hospital",
+    "keywords": ["dr. md. rafiqul islam", "hematology", "sbmch", "barishal", "barisal", "thalassemia", "রফিকুল ইসলাম"]
+  },
+  {
+    "fullName": "Dr. Qazi Mushtaq Hussain",
+    "specialty": "Blood Disease Specialist",
+    "city": "Dhaka",
+    "hospital": "National Institute of Cancer Research & Hospital",
+    "keywords": ["dr. qazi mushtaq hussain", "blood disease", "nicrh", "dhaka", "hematology", "কাজী মুশতাক হোসেন"]
+  },
+  {
+    "fullName": "Dr. Salma Afrose",
+    "specialty": "Pediatric Hematology & Thalassemia Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Shishu Hospital & Institute",
+    "keywords": ["dr. salma afrose", "pediatric hematology", "shishu", "dhaka", "thalassemia", "সালমা আফরোজ"]
+  },
+  {
+    "fullName": "Dr. Mahbubur Rahman",
+    "specialty": "Hemato-Oncologist",
+    "city": "Dhaka",
+    "hospital": "Labaid Specialized Hospital",
+    "keywords": ["dr. mahbubur rahman", "hemato oncology", "labaid", "dhaka", "cancer", "মাহবুবুর রহমান"]
+  },
+  {
+    "fullName": "Dr. Dilip Kumar Dey",
+    "specialty": "Hematology Specialist",
+    "city": "Sylhet",
+    "hospital": "Mount Adora Hospital",
+    "keywords": ["dr. dilip kumar dey", "hematology", "sylhet", "blood disease", "দিলীপ কুমার দে"]
+  },
+  {
+    "fullName": "Dr. M. A. Karim",
+    "specialty": "Pediatric Hematology Specialist",
+    "city": "Chattogram",
+    "hospital": "Chattogram Maa-O-Shishu Hospital",
+    "keywords": ["dr. m. a. karim", "pediatric hematology", "chittagong", "chattogram", "maa o shishu", "শিশু", "করিম"]
+  },
+  {
+    "fullName": "Dr. Taslima Begum",
+    "specialty": "Hematology Specialist",
+    "city": "Rajshahi",
+    "hospital": "Rajshahi Medical College Hospital",
+    "keywords": ["dr. taslima begum", "hematology", "rmch", "rajshahi", "blood disease", "তাসলিমা বেগম"]
+  },
+  {
+    "fullName": "Dr. Gazi Sharmin Rahman",
+    "specialty": "Thalassemia Specialist",
+    "city": "Dhaka",
+    "hospital": "Bangladesh Thalassemia Foundation",
+    "keywords": ["dr. gazi sharmin rahman", "thalassemia", "btf", "dhaka", "blood disease", "গাজী শারমিন রহমান"]
+  },
+  {
+    "fullName": "Dr. Kamrul Hasan",
+    "specialty": "Pediatric Hematology Specialist",
+    "city": "Mymensingh",
+    "hospital": "Mymensingh Medical College Hospital",
+    "keywords": ["dr. kamrul hasan", "pediatric hematology", "mmch", "mymensingh", "children", "কামরুল হাসান"]
+  }
+]

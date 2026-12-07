@@ -1,0 +1,146 @@
+[
+  {
+    "hospitalName": "Bangladesh Thalassemia Foundation",
+    "city": "Dhaka",
+    "category": "Thalassemia Center",
+    "keywords": ["btf", "thalassemia", "blood transfusion", "রক্ত", "থ্যালাসেমিয়া", "dhaka"]
+  },
+  {
+    "hospitalName": "National Institute of Blood Diseases & Bone Marrow Transplant",
+    "city": "Dhaka",
+    "category": "Blood Disease Center",
+    "keywords": ["nibd", "blood disease", "bone marrow transplant", "hematology", "রক্তরোগ", "bmt"]
+  },
+  {
+    "hospitalName": "Bangladesh Shishu Hospital & Institute",
+    "city": "Dhaka",
+    "category": "Children's Hospital",
+    "keywords": ["shishu", "child hematology", "pediatric", "children", "শিশু", "thalassemia"]
+  },
+  {
+    "hospitalName": "Dhaka Medical College Hospital",
+    "city": "Dhaka",
+    "category": "Medical College Hospital",
+    "keywords": ["dmch", "hematology", "government", "transfusion", "ঢাকা মেডিকেল"]
+  },
+  {
+    "hospitalName": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["bsmmu", "pg hospital", "hematology", "thalassemia", "বিএসএমএমইউ", "university"]
+  },
+  {
+    "hospitalName": "Combined Military Hospital (CMH)",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["cmh", "military hospital", "hematology", "dhaka cantonment", "সিএমএইচ"]
+  },
+  {
+    "hospitalName": "Evercare Hospital Dhaka",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["evercare", "apollo", "hematology", "thalassemia", "bashundhara"]
+  },
+  {
+    "hospitalName": "Labaid Specialized Hospital",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["labaid", "hematology", "dhanmondi", "ল্যাবএইড"]
+  },
+  {
+    "hospitalName": "Ibn Sina Specialized Hospital",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["ibn sina", "hematology", "dhanmondi", "ইবনে সিনা"]
+  },
+  {
+    "hospitalName": "Square Hospital",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["square", "hematology", "panthapath", "thalassemia", "স্কয়ার"]
+  },
+  {
+    "hospitalName": "United Hospital",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["united", "hematology", "gulshan", "thalassemia", "ইউনাইটেড"]
+  },
+  {
+    "hospitalName": "Ahsania Mission Cancer & General Hospital",
+    "city": "Dhaka",
+    "category": "Specialized Hospital",
+    "keywords": ["amcgh", "cancer", "hematology", "hemato oncology", "uttara"]
+  },
+  {
+    "hospitalName": "Chattogram Medical College Hospital",
+    "city": "Chattogram",
+    "category": "Medical College Hospital",
+    "keywords": ["cmch", "chittagong", "hematology", "চট্টগ্রাম", "medical college"]
+  },
+  {
+    "hospitalName": "Rajshahi Medical College Hospital",
+    "city": "Rajshahi",
+    "category": "Medical College Hospital",
+    "keywords": ["rmch", "rajshahi", "hematology", "রাজশাহী", "medical college"]
+  },
+  {
+    "hospitalName": "Sylhet MAG Osmani Medical College Hospital",
+    "city": "Sylhet",
+    "category": "Medical College Hospital",
+    "keywords": ["osmani", "sylhet", "hematology", "সিলেট", "medical college"]
+  },
+  {
+    "hospitalName": "Khulna Medical College Hospital",
+    "city": "Khulna",
+    "category": "Medical College Hospital",
+    "keywords": ["kmch", "khulna", "hematology", "খুলনা", "medical college"]
+  },
+  {
+    "hospitalName": "Mymensingh Medical College Hospital",
+    "city": "Mymensingh",
+    "category": "Medical College Hospital",
+    "keywords": ["mmch", "mymensingh", "hematology", "ময়মনসিংহ", "medical college"]
+  },
+  {
+    "hospitalName": "Rangpur Medical College Hospital",
+    "city": "Rangpur",
+    "category": "Medical College Hospital",
+    "keywords": ["rpmch", "rangpur", "hematology", "রংপুর", "medical college"]
+  },
+  {
+    "hospitalName": "Barishal Sher-e-Bangla Medical College Hospital",
+    "city": "Barishal",
+    "category": "Medical College Hospital",
+    "keywords": ["sbmch", "barisal", "barishal", "hematology", "বরিশাল", "medical college"]
+  },
+  {
+    "hospitalName": "Cumilla Medical College Hospital",
+    "city": "Cumilla",
+    "category": "Medical College Hospital",
+    "keywords": ["comilla", "cumilla", "hematology", "কুমিল্লা", "medical college"]
+  },
+  {
+    "hospitalName": "Shaheed Suhrawardy Medical College Hospital",
+    "city": "Dhaka",
+    "category": "Medical College Hospital",
+    "keywords": ["suhrawardy", "shsmc", "hematology", "government", "dhaka"]
+  },
+  {
+    "hospitalName": "Sir Salimullah Medical College Mitford Hospital",
+    "city": "Dhaka",
+    "category": "Medical College Hospital",
+    "keywords": ["mitford", "ssmc", "hematology", "old dhaka", "government"]
+  },
+  {
+    "hospitalName": "Kurmitola General Hospital",
+    "city": "Dhaka",
+    "category": "Government Hospital",
+    "keywords": ["kurmitola", "government", "dhaka", "hematology"]
+  },
+  {
+    "hospitalName": "Mugda Medical College Hospital",
+    "city": "Dhaka",
+    "category": "Medical College Hospital",
+    "keywords": ["mugda", "government", "dhaka", "hematology"]
+  }
+]

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id">178538608575-eaa38jt9apv0r5p1q13lhuo7e8ea8e2o.apps.googleusercontent.com</string>
+    <string name="server_client_id">178538608575-eaa38jt9apv0r5p1q13lhuo7e8ea8e2o.apps.googleusercontent.com</string>
+    <string name="google_api_key">AIzaSyAOsKT4ZgAGjk1hD75Awlk8RAQaRhdaGgQ</string>
+    <string name="google_app_id">1:178538608575:android:thalcareplus</string>
+    <string name="project_id">gen-lang-client-0513010894</string>
+    <string name="gcm_defaultSenderId">178538608575</string>
+    <string name="app_name">ThalCare+</string>
+</resources>
