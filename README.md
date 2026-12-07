@@ -1,12 +1,29 @@
-# ThalCare+
+<div align="center">
 
-**Offline-first, AES-256-GCM encrypted thalassemia care companion built with Flutter.**
+<img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="ThalCare+ App Icon" width="112" />
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.x%20%7C%20Dart%20%5E3.10.1-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
-[![Storage](https://img.shields.io/badge/Encryption-AES--256--GCM%20Local-059669)](#privacy--local-aes-256-gcm-encryption)
-[![Tests](https://img.shields.io/badge/Tests-242%20Passing-16A34A)](#build--test)
-[![Release](https://img.shields.io/github/v/release/CodeByArnob/ThalCare-Plus?label=Release&color=EA580C)](https://github.com/CodeByArnob/ThalCare-Plus/releases/tag/v1.0.0)
+<h1>ThalCare+</h1>
+
+<p><strong>Offline-first, AES-256-GCM encrypted thalassemia care companion built with Flutter.</strong></p>
+
+<p>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.x%20%7C%20Dart%20%5E3.10.1-02569B?logo=flutter&logoColor=white" alt="Flutter" /></a>
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform Android" /></a>
+  <a href="#privacy--local-aes-256-gcm-encryption"><img src="https://img.shields.io/badge/Encryption-AES--256--GCM%20Local-059669" alt="AES-256-GCM Local Encryption" /></a>
+  <a href="#build--test"><img src="https://img.shields.io/badge/Tests-242%20Passing-16A34A" alt="242 Tests Passing" /></a>
+  <a href="https://github.com/CodeByArnob/ThalCare-Plus/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/CodeByArnob/ThalCare-Plus?label=Release&color=EA580C" alt="Release v1.0.0" /></a>
+</p>
+
+<p>
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#feature-highlights">Features</a> ·
+  <a href="#architecture--key-engineering-details">Architecture</a> ·
+  <a href="#closed-app-alarm-reliability">Reminder Reliability</a> ·
+  <a href="#build--test">Build &amp; Test</a> ·
+  <a href="https://github.com/CodeByArnob/ThalCare-Plus/releases/tag/v1.0.0">Download APK</a>
+</p>
+
+</div>
 
 ThalCare+ helps thalassemia patients and families manage daily iron-chelation medications, blood transfusion cycles, Hemoglobin/Ferritin lab trends, bilingual clinical summaries, and emergency medical IDs—100% offline with zero accounts, zero cloud dependency, and zero tracking.
 
